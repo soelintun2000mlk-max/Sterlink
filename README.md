@@ -1,0 +1,2 @@
+# Sterlink
+starlink.bypass
